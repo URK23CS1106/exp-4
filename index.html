@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CityCab - Cab Booking</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    /* Navigation bar styling */
+    nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.85);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 50px;
+        z-index: 10;
+    }
+
+    nav img {
+        height: 40px;
+        margin-right: 10px;
+    }
+
+    nav h1 {
+        color: white;
+        font-size: 24px;
+        display: inline-block;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+    }
+
+    nav ul li {
+        margin: 0 15px;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: yellow;
+    }
+
+    /* Section styling */
+    section {
+        height: 100vh;
+        padding-top: 60px; /* space for fixed nav */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-size: 20px;
+    }
+
+    #home {
+        background: url('c:\\Users\\USER\\OneDrive\\Pictures\\cab 4.jpg') no-repeat center center/cover;
+        color: white;
+        text-shadow: 1px 1px 3px black;
+    }
+
+    #book {
+        background: #222;
+        color: white;
+        text-align: center;
+    }
+
+    #pricing {
+        background: #f1ce04;;
+    }
+
+    #contact {
+        background: #222;
+        color: white;
+        text-align: center;
+    }
+
+    /* Login box in home */
+    .login-box {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 30px;
+        width: 300px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        position: relative;
+    }
+
+    .login-box h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .login-box input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        transition: 0.3s;
+    }
+
+    .login-box input:focus {
+        border-color: #ff9800;
+        outline: none;
+        box-shadow: 0 0 8px rgba(255,152,0,0.7);
+    }
+
+    .login-box button {
+        width: 100%;
+        padding: 10px;
+        background: #ff9800;
+        border: none;
+        color: white;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .login-box button:hover {
+        background: #e68900;
+        transform: scale(1.05);
+    }
+</style>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav>
+    <div style="display:flex; align-items:center;">
+        <img src="c:\Users\USER\OneDrive\Pictures\cab3.jpg" alt="Logo">
+        <h1>CityRide</h1>
+    </div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#book">Book a Ride</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Home Section -->
+<section id="home">
+    <div class="login-box">
+        <h2>Login</h2>
+        <form>
+            <input type="text" placeholder="Username" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</section>
+
+<!-- Book a Ride Section -->
+<section id="book">
+    <h2>Book a Ride</h2>
+    <p>Choose your destination, set your pickup point, and book your ride instantly.</p>
+</section>
+
+<!-- Pricing Section -->
+<section id="pricing">
+    <h2>Pricing</h2>
+    <p>Affordable rates starting at ₹10/km. Special discounts for frequent riders.</p>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Address: 123 CityRide Lane, Downtown, YourCity</p>
+    <p>📞 Phone: +91 98765 43210</p>
+    <p>📧 Email: support@cityride.com</p>
+</section>
+
+</body>
+</html>
